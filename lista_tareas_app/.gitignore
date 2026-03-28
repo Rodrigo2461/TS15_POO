@@ -1,0 +1,22 @@
+# ── PyInstaller ────────────────────────────────────────────────────────────
+# Carpetas generadas durante la compilación del ejecutable
+build/
+dist/
+*.spec
+
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Entornos virtuales ──────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+
+# ── IDEs ────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
